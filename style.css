@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+p{
+    color: rgb(218, 108, 18);
+}
+
+div{
+    border: 8px solid #e051e0;
+}
+
+/* Las clases afectan a los elementos que contengan la misma clase */
+.clase-caja{
+    border: #e051e0;
+    background-color: blueviolet;
+}
+
+.clase-parrafo{
+    color: rgb(61, 180, 25);
+}
+
+/* Los ID afectan a elementos especificos por su ID */
+#fotografia{
+    border: 8px solid #e051e0;
+    width: 300px;
+}
+
+#camara{
+    border: 8px solid #e809bf;
+    width: 300px;
+}
